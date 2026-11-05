@@ -23,7 +23,7 @@ Containerized Build Pipeline
 Phase 2 is over and moving on to phase 3.
 
 phase 3 includes:
-more about async mapping
+more about async mions apping
 introducing kafka
 asynchronous processing + event-driven architecture + decoupling
 
@@ -31,6 +31,14 @@ phase 3 is over
 
 Phase 4 — Security, Authentication & Distributed Rate Limiting 🚧
 
-Harden the URL shortener for real-world security threats and horizontal scaling.
+Added redis - based rate limiting useing lua script
+Api key Authentications
+user onboarding 
+Resource authorization / Ownership
+Resilient Asynchronous Event Pipeline
+added important limitations to kafka when it fails
+graceful shutdown
+kafka consumer observability
 
-Will update the readme as we progress in this project.
+
+Tests for p95 , p90 left

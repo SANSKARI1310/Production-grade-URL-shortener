@@ -34,7 +34,7 @@ out/
 /.nb-gradle/
 
 ### VS Code ###
-.vscode/
+.vscode
 .classpath
 .project
 .settings/
@@ -47,3 +47,8 @@ out/
 *.log
 bin/
 out/
+
+# Local environment and runtime output
+.env
+.env.*
+logs/

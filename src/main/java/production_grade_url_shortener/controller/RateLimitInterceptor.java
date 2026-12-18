@@ -17,7 +17,7 @@ import production_grade_url_shortener.service.DistributedRateLimitService;
 @Component
 public class RateLimitInterceptor  implements HandlerInterceptor {
     
-    private static final Set<String> paths= Set.of("POST" , "PUT" , "DELETE");
+    private static final Set<String> paths= Set.of("POST" , "PUT" , "DELETE" , "PATCH");
     private final DistributedRateLimitService rateLimitingService;
     public RateLimitInterceptor(DistributedRateLimitService rateLimitingService)
     {
@@ -69,7 +69,7 @@ public class RateLimitInterceptor  implements HandlerInterceptor {
             response.setContentType("application/json");
             response.getWriter().write("""
                     {
-                        "error" : "Too many requests"
+                        "error" : "Too many requests",
                         "message" : "You have exceeded the rate limit"
                     }
                     """

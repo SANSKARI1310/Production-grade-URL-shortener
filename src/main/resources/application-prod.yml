@@ -1,4 +1,4 @@
-debug: true
+debug: false
 
 app:
   domain: ${APP_DOMAIN:localhost}
@@ -20,8 +20,8 @@ spring:
   kafka:
     bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:kafka:9092}
     acks: all
-      retries: 5
-      properties:
+    retries: 5
+    properties:
         enable.idempotence: true
         max.in.flight.requests.per.connection: 5
         retry.backoff.ms: 200

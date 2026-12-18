@@ -11,7 +11,7 @@ import production_grade_url_shortener.util.IdGenerator;
 import production_grade_url_shortener.util.SnowFlakeIdgenerator;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class snowflakeConcurrency {
+public class SnowflakeConcurrencyTest {
     
      @Test
     void shouldGenerateUniqueIdsConcurrently() throws InterruptedException {
